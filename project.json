@@ -1,0 +1,48 @@
+{
+  "title": "DeporteS",
+  "author": "Alexsi Esau Torres CarreÃ±o (Maestro), Hector Espinoza Hernandez (Maestro)",
+  "date": "2/12/25",
+  "areaCodes": [
+    "ef"
+  ],
+  "areas": {
+    "es": "Educación física"
+  },
+  "levels": {
+    "es": "UNIVERSIDAD"
+  },
+  "description": {
+    "es": ""
+  },
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "cover": "juegos-resized.jpg",
+  "thumbnail": "juegos-resized1.jpg",
+  "mainFile": "juegos_de__educacion_fisica.jclic",
+  "activities": 3,
+  "mediaFiles": 12,
+  "totalSize": 630789,
+  "files": [
+    "albitro.jpg",
+    "bernabeu-resized.jpg",
+    "cancha.jpg",
+    "copa_del_mundo-resized.jpg",
+    "deportes_acuaticos_53646_600.jpg",
+    "imsmanifest.xml",
+    "index.html",
+    "jabulani-resized.jpg",
+    "juegos-resized.jpg",
+    "juegos-resized1.jpg",
+    "juegos_de__educacion_fisica.jclic",
+    "juegos_de__educacion_fisica.jclic.js",
+    "porteria.jpg",
+    "portero-resized.jpg",
+    "project.json",
+    "ronaldo-resized.jpg",
+    "tarjetas-resized.jpg"
+  ]
+}
